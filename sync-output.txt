@@ -1,0 +1,4 @@
+Fetching npm advisories from GitHub Advisory Database...
+Fetched 100 advisories
+Found 36 supply-chain threats
+Added 36 new threats (78 total)
